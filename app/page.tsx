@@ -46,8 +46,7 @@ export default function Home() {
               <span className="text-white">Paths in Seconds</span>
             </h1>
             <p className="text-xl text-gray-300 max-w-2xl mx-auto leading-relaxed">
-              Get personalized roadmaps, voice commands, AI suggestions, and real-time previews. 
-              Your career just got smarter.
+              Get personalized roadmaps, voice commands, AI suggestions, and real-time previews. Your career just got smarter.
             </p>
             <div className="flex gap-4 justify-center pt-4">
               <Link

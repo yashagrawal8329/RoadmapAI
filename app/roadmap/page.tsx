@@ -19,7 +19,6 @@ export default function RoadmapPage() {
   const [darkMode, setDarkMode] = useState(true);
   const [showPreview, setShowPreview] = useState(false);
   const [favorites, setFavorites] = useState<RoadmapOutput[]>([]);
-  const [shareLink, setShareLink] = useState('');
   const recognitionRef = useRef<any>(null);
 
   // Initialize Speech Recognition
@@ -149,7 +148,6 @@ export default function RoadmapPage() {
   function generateShareLink() {
     if (!result) return;
     const link = `${window.location.origin}/roadmap?share=${btoa(JSON.stringify(result))}`;
-    setShareLink(link);
     navigator.clipboard.writeText(link);
     alert('🔗 Share link copied!');
   }
