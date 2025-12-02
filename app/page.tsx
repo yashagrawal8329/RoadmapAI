@@ -245,7 +245,7 @@ export default function Home() {
             href="/roadmap"
             className="inline-block px-12 py-4 bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700 text-white text-xl font-bold rounded-xl transition-all duration-300 shadow-2xl hover:shadow-purple-500/50 hover:scale-105"
           >
-            Start Now - It's Free →
+            Start Now - It&apos;s Free →
           </Link>
         </div>
       </section>

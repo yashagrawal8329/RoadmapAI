@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { readFileSync } from "fs";
 import path from "path";
 import { createServerSupabaseClient } from "@/lib/supabaseServer";
-import { callOpenAI } from "@/lib/openai";
+import { callGemini } from "@/lib/gemini";
 import { RoadmapInput } from "@/types/roadmap";
 
 export async function POST(req: Request) {
@@ -26,9 +26,9 @@ export async function POST(req: Request) {
       console.warn("README.md not found, continuing without project context");
     }
 
-    // Build and send prompt to OpenAI
+    // Build and send prompt to Gemini
     const prompt = buildPrompt(body, readmeContent);
-    const aiText = await callOpenAI(prompt);
+    const aiText = await callGemini(prompt);
 
     if (!aiText || aiText.trim().length === 0) {
       return NextResponse.json({ error: "Failed to generate roadmap content" }, { status: 500 });
